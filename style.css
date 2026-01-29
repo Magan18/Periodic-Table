@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: radial-gradient(circle at top, #0b132b, #000814);
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+#search {
+  padding: 10px 15px;
+  width: 260px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 25px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+#periodic-table {
+  display: grid;
+  grid-template-columns: repeat(18, 72px);
+  grid-auto-rows: 72px;
+  gap: 6px;
+  justify-content: center;
+}
+
+.element {
+  background: linear-gradient(145deg, #111c3a, #0b132b);
+  border-radius: 10px;
+  padding: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.element:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px #3a86ff;
+}
+
+.number {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.symbol {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.name {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.f-block {
+  display: grid;
+  grid-template-columns: repeat(15, 72px);
+  gap: 6px;
+  justify-content: center;
+}
+
+.hidden {
+  opacity: 0.15;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #0b132b;
+  padding: 25px;
+  width: 380px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px #3a86ff;
+  text-align: left;
+}
+
+#close-modal {
+  float: right;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.modal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.hidden {
+  display: none;
+}

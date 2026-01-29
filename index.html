@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Periodic Table(Created By:Magan goel)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<!-- elements -->
+<div id="element-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <h2 id="modal-title"></h2>
+
+    <div class="modal-grid">
+      <div><strong>Atomic Number:</strong> <span id="m-number"></span></div>
+      <div><strong>Symbol:</strong> <span id="m-symbol"></span></div>
+      <div><strong>Atomic Mass:</strong> <span id="m-mass"></span></div>
+      <div><strong>Period:</strong> <span id="m-period"></span></div>
+      <div><strong>Group:</strong> <span id="m-group"></span></div>
+      <div><strong>Electron Config:</strong> <span id="m-ec"></span></div>
+      <div><strong>Melting Point (°C):</strong> <span id="m-mp"></span></div>
+      <div><strong>Boiling Point (°C):</strong> <span id="m-bp"></span></div>
+    </div>
+  </div>
+</div>
+
+<body>
+
+  <h1>Periodic Table of Elements</h1>
+
+  <input
+    type="text"
+    id="search"
+    placeholder="Search by name or symbol..."
+  />
+
+  <div class="table-wrapper">
+    <div id="periodic-table"></div>
+  </div>
+  <h2>Lanthanides</h2>
+  <div id="lanthanides" class="f-block"></div>
+  <h2>Actinides</h2>
+  <div id="actinides" class="f-block"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
